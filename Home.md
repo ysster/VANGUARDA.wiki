@@ -2,9 +2,9 @@
 
 ##  Visão Geral
 O projeto consiste em um **jogo 2D de ação e aventura**, no qual o jogador controla um personagem armado que deve derrotar inimigos e superar obstáculos de **parkour**.  
-Após eliminar os inimigos de uma fase, o jogador encontrará **dois caminhos possíveis** para seguir. A escolha do caminho será feita **por comando de voz**, o que adiciona uma camada de interatividade e inovação ao jogo.  
+Após eliminar os inimigos de uma fase, o jogador encontrará **dois caminhos possíveis** para seguir. A escolha do caminho será feita por clique no mouse, o que adiciona uma camada de interatividade e inovação ao jogo.  
 
-Além disso, existe uma **sequência secreta de comandos de voz** que, se descoberta, revela uma **string especial** e permite **zerar o jogo de forma oculta**.
+Além disso, existe uma **sequência secreta ** que, se descoberta, revela uma **string especial** e permite **zerar o jogo de forma oculta**.
 
 ---
 
@@ -15,7 +15,7 @@ Um jogo interativo de **ação com elementos de plataforma e reconhecimento de v
 O jogador deve:
 1. **Abater inimigos** em cada fase.  
 2. **Superar obstáculos** de parkour.  
-3. **Escolher caminhos** por meio da voz.  
+3. **Escolher caminhos** .  
 4. Descobrir **a sequência secreta** para desbloquear o final verdadeiro.  
 
 ---
@@ -23,9 +23,9 @@ O jogador deve:
 ###  Funcionalidades Principais
 - **Sistema de combate:** o personagem possui uma arma para enfrentar inimigos.  
 - **Movimentação e Parkour:** pular, correr, escalar e se equilibrar em plataformas.  
-- **Escolhas por voz:** o jogo interpreta a voz do jogador (ex: “esquerda” ou “direita”) para decidir o caminho.  
+- **Escolhas por voz:** através do clique no mouse (ex: “esquerda” ou “direita”) para decidir o caminho.  
 - **Sistema de fases:** cada fase contém desafios e inimigos diferentes.  
-- **Final secreto:** uma sequência oculta de voz revela uma string especial e encerra o jogo de forma alternativa.  
+- **Final secreto:** uma sequência oculta revela uma string especial e encerra o jogo de forma alternativa.  
 
 ---
 
